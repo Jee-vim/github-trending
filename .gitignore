@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Test coverage
+coverage/
+
+# Environment files
+.env
+.env.local
+
+# Cache files
+.sent-repos.json
+
+# OS files
+.DS_Store
+Thumbs.db
